@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T22:07:00Z",
+  "items": [
+    {
+      "category": "politics",
+      "channel": "trade",
+      "fact": "The European Parliament approved EU trade and investment agreements with Indonesia that will remove import duties on more than 98% of tariff lines, with provisional effect expected from the start of 2027.",
+      "happenedAt": "2026-12-16T11:00:00Z",
+      "verifiedAt": "2026-12-16T22:07:00Z",
+      "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china",
+      "confirmingUrl": "https://www.reuters.com/business/eu-indonesia-trade-deal-clears-final-hurdle-european-parliament-2026-12-16/"
+    },
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker was struck by an unknown projectile 96 nautical miles east of Ras Al Khafji, Saudi Arabia, starting a fire in its engine room, UK Maritime Trade Operations reported.",
+      "happenedAt": "2026-12-16T05:55:00Z",
+      "verifiedAt": "2026-12-16T22:07:00Z",
+      "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26-1.pdf?rev=c83dd6f856234a1f8f9a69aed9786dc9",
+      "confirmingUrl": "https://www.dawn.com/news/2051660"
+    }
+  ]
+}
