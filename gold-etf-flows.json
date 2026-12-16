@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "frequency": "weekly",
+  "scope": "global",
+  "periodStart": "2026-12-05",
+  "periodEnd": "2026-12-11",
+  "publishedAt": "2026-12-14T08:00:00Z",
+  "expiresAt": "2026-12-21T08:00:00Z",
+  "netFundFlowsUsdMillions": 715.6,
+  "holdingsChangeTonnes": 4.4,
+  "sourceUrl": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
+  "attribution": "Sources: Bloomberg, Company Filings, ICE Benchmark Administration, World Gold Council"
+}
