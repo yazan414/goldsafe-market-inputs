@@ -1,22 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:07:00Z",
+  "updatedAt": "2026-12-17T01:59:00Z",
   "items": [
     {
       "category": "politics",
       "channel": "trade",
-      "fact": "The European Parliament approved EU trade and investment agreements with Indonesia that will remove import duties on more than 98% of tariff lines, with provisional effect expected from the start of 2027.",
-      "happenedAt": "2026-12-16T11:00:00Z",
-      "verifiedAt": "2026-12-16T22:07:00Z",
-      "sourceUrl": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china",
-      "confirmingUrl": "https://www.reuters.com/business/eu-indonesia-trade-deal-clears-final-hurdle-european-parliament-2026-12-16/"
+      "fact": "The European Union and India signed a free trade agreement in Brussels creating a free trade zone of some two billion people, liberalising trade for over 96% of EU exports to India and over 99% of Indian exports to the EU.",
+      "happenedAt": "2026-12-16T15:00:00Z",
+      "verifiedAt": "2026-12-17T01:59:00Z",
+      "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
+      "confirmingUrl": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/"
+    },
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker struck by an unknown projectile 33 nautical miles northeast of Djibouti sustained major damage, suffered multiple casualties and sank, UK Maritime Trade Operations reported.",
+      "happenedAt": "2026-12-16T13:37:00Z",
+      "verifiedAt": "2026-12-17T01:59:00Z",
+      "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf?rev=2747ea4b9f3c4dffb044d600c3658fb9",
+      "confirmingUrl": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
     },
     {
       "category": "conflict",
       "channel": "energy",
       "fact": "A tanker was struck by an unknown projectile 96 nautical miles east of Ras Al Khafji, Saudi Arabia, starting a fire in its engine room, UK Maritime Trade Operations reported.",
       "happenedAt": "2026-12-16T05:55:00Z",
-      "verifiedAt": "2026-12-16T22:07:00Z",
+      "verifiedAt": "2026-12-17T01:59:00Z",
       "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26-1.pdf?rev=c83dd6f856234a1f8f9a69aed9786dc9",
       "confirmingUrl": "https://www.dawn.com/news/2051660"
     }
