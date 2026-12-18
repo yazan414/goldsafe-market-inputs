@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:57:24Z",
+  "updatedAt": "2026-12-18T01:57:59Z",
   "items": [
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "Maritime security sources told Reuters that Iran hit at least eight oil tankers, six of them carrying crude, across the Middle East in 24 hours, the most strikes in a single day since the US-Israeli war with Iran began in February.",
+      "happenedAt": "2026-12-17T15:20:00Z",
+      "verifiedAt": "2026-12-18T01:57:59Z",
+      "sourceUrl": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+      "confirmingUrl": "https://www.aljazeera.com/amp/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    },
+    {
+      "category": "politics",
+      "channel": "financial_markets",
+      "fact": "The European Central Bank raised its three key interest rates by 25 basis points, taking the deposit facility rate to 2.75% from 23 December, citing a more persistent energy shock and stronger near-term inflation pressure.",
+      "happenedAt": "2026-12-17T13:15:00Z",
+      "verifiedAt": "2026-12-18T01:57:59Z",
+      "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "confirmingUrl": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/"
+    },
     {
       "category": "sanctions",
       "channel": "energy",
       "fact": "The EU adopted its 22nd sanctions package against Russia, extending economic sanctions for 36 months to end-December 2029 and adding measures on Russian banks, crypto platforms, energy actors and 74 shadow-fleet vessels.",
       "happenedAt": "2026-12-17T08:28:00Z",
-      "verifiedAt": "2026-12-17T10:57:24Z",
+      "verifiedAt": "2026-12-18T01:57:59Z",
       "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
       "confirmingUrl": "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/"
-    },
-    {
-      "category": "politics",
-      "channel": "trade",
-      "fact": "The European Union and India signed a free trade agreement in Brussels creating a free trade zone of some two billion people, liberalising trade for over 96% of EU exports to India and over 99% of Indian exports to the EU.",
-      "happenedAt": "2026-12-16T15:00:00Z",
-      "verifiedAt": "2026-12-17T10:57:24Z",
-      "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
-      "confirmingUrl": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker struck by an unknown projectile 33 nautical miles northeast of Djibouti sustained major damage, suffered multiple casualties and sank, UK Maritime Trade Operations reported.",
-      "happenedAt": "2026-12-16T13:37:00Z",
-      "verifiedAt": "2026-12-17T10:57:24Z",
-      "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf?rev=2747ea4b9f3c4dffb044d600c3658fb9",
-      "confirmingUrl": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
     }
   ]
 }
