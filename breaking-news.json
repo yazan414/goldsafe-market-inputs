@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:57:59Z",
+  "updatedAt": "2026-12-18T10:57:11Z",
   "items": [
     {
       "category": "conflict",
       "channel": "energy",
       "fact": "Maritime security sources told Reuters that Iran hit at least eight oil tankers, six of them carrying crude, across the Middle East in 24 hours, the most strikes in a single day since the US-Israeli war with Iran began in February.",
       "happenedAt": "2026-12-17T15:20:00Z",
-      "verifiedAt": "2026-12-18T01:57:59Z",
+      "verifiedAt": "2026-12-18T10:57:11Z",
       "sourceUrl": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
       "confirmingUrl": "https://www.aljazeera.com/amp/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     },
     {
       "category": "politics",
       "channel": "financial_markets",
-      "fact": "The European Central Bank raised its three key interest rates by 25 basis points, taking the deposit facility rate to 2.75% from 23 December, citing a more persistent energy shock and stronger near-term inflation pressure.",
-      "happenedAt": "2026-12-17T13:15:00Z",
-      "verifiedAt": "2026-12-18T01:57:59Z",
-      "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "confirmingUrl": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/"
+      "fact": "The Bank of Japan raised its policy rate by 25 basis points to around 1.5% in a 7-2 vote, its highest level since 1995, and said it will continue raising rates as conditions develop.",
+      "happenedAt": "2026-12-18T02:53:00Z",
+      "verifiedAt": "2026-12-18T10:57:11Z",
+      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "confirmingUrl": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
     },
     {
       "category": "sanctions",
       "channel": "energy",
       "fact": "The EU adopted its 22nd sanctions package against Russia, extending economic sanctions for 36 months to end-December 2029 and adding measures on Russian banks, crypto platforms, energy actors and 74 shadow-fleet vessels.",
       "happenedAt": "2026-12-17T08:28:00Z",
-      "verifiedAt": "2026-12-18T01:57:59Z",
+      "verifiedAt": "2026-12-18T10:57:11Z",
       "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
       "confirmingUrl": "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/"
     }
