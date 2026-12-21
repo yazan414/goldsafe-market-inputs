@@ -1,33 +1,33 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:57:00Z",
-  "items": [
-    {
-      "category": "sanctions",
-      "channel": "energy",
-      "fact": "The United States sanctioned a customs broker, a shipping agent, two vessel management companies, three individuals and eight further entities and one individual over trade in Iranian petroleum and petrochemical products, identifying one vessel as blocked property.",
-      "happenedAt": "2026-12-18T18:04:11Z",
-      "verifiedAt": "2026-12-21T01:57:00Z",
-      "sourceUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/us-issues-iran-related-sanctions-targeting-petroleum-petrochemical-products-2026-12-18/"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A Houthi drone struck the Khazeen Gas liquefied petroleum gas facility in Jeddah, the Saudi-led coalition said, a day after the Houthis threatened Saudi Red Sea ports.",
-      "happenedAt": "2026-12-20T07:00:23Z",
-      "verifiedAt": "2026-12-21T01:57:00Z",
-      "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/most-gulf-stocks-close-higher-saudi-shares-extend-rebound-2026-12-20/"
-    },
-    {
-      "category": "conflict",
-      "channel": "trade",
-      "fact": "A bulk carrier in the Strait of Hormuz was struck on its starboard quarter by an unknown projectile that started a fire, the UK Maritime Trade Operations agency said.",
-      "happenedAt": "2026-12-20T21:45:00Z",
-      "verifiedAt": "2026-12-21T01:57:00Z",
-      "sourceUrl": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/",
-      "confirmingUrl": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218"
-    }
-  ]
+    "items": [
+        {
+            "category": "sanctions",
+            "channel": "energy",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/us-issues-iran-related-sanctions-targeting-petroleum-petrochemical-products-2026-12-18/",
+            "fact": "The United States sanctioned a customs broker, a shipping agent, two vessel management companies, three individuals and eight further entities and one individual over trade in Iranian petroleum and petrochemical products, identifying one vessel as blocked property.",
+            "happenedAt": "2026-12-18T18:04:11Z",
+            "sourceUrl": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products",
+            "verifiedAt": "2026-12-21T10:58:00Z"
+        },
+        {
+            "category": "conflict",
+            "channel": "energy",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/most-gulf-stocks-close-higher-saudi-shares-extend-rebound-2026-12-20/",
+            "fact": "A Houthi drone struck the Khazeen Gas liquefied petroleum gas facility in Jeddah, the Saudi-led coalition said, a day after the Houthis threatened Saudi Red Sea ports.",
+            "happenedAt": "2026-12-20T07:00:23Z",
+            "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+            "verifiedAt": "2026-12-21T10:58:00Z"
+        },
+        {
+            "category": "conflict",
+            "channel": "trade",
+            "confirmingUrl": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218",
+            "fact": "Unknown projectiles struck a bulk carrier and, about 90 minutes later, a tanker in the Strait of Hormuz, starting fires on both vessels, the UK Maritime Trade Operations agency said.",
+            "happenedAt": "2026-12-20T21:45:00Z",
+            "sourceUrl": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/",
+            "verifiedAt": "2026-12-21T10:58:00Z"
+        }
+    ],
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-21T10:58:00Z"
 }
