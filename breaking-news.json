@@ -1,33 +1,33 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:00:00Z",
   "items": [
     {
       "category": "conflict",
-      "channel": "energy",
-      "fact": "A Houthi drone struck the Khazeen Gas liquefied petroleum gas facility in Jeddah, the Saudi-led coalition said, a day after the Houthis threatened Saudi Red Sea ports.",
-      "happenedAt": "2026-12-20T07:00:23Z",
-      "verifiedAt": "2026-12-22T02:00:00Z",
-      "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/most-gulf-stocks-close-higher-saudi-shares-extend-rebound-2026-12-20/"
-    },
-    {
-      "category": "conflict",
       "channel": "trade",
+      "confirmingUrl": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218",
       "fact": "Unknown projectiles struck a bulk carrier and, about 90 minutes later, a tanker in the Strait of Hormuz, starting fires on both vessels, the UK Maritime Trade Operations agency said.",
       "happenedAt": "2026-12-20T21:45:00Z",
-      "verifiedAt": "2026-12-22T02:00:00Z",
       "sourceUrl": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/",
-      "confirmingUrl": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218"
+      "verifiedAt": "2026-12-22T11:00:00Z"
     },
     {
       "category": "politics",
       "channel": "trade",
+      "confirmingUrl": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/",
       "fact": "The US House passed the Export Controls Modernization Act 331-0, sending legislation to tighten advanced chip exports to China and require allies to restrict chipmaking-equipment sales to President Donald Trump.",
       "happenedAt": "2026-12-21T21:33:00Z",
-      "verifiedAt": "2026-12-22T02:00:00Z",
       "sourceUrl": "https://clerk.house.gov/Votes/2026382",
-      "confirmingUrl": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
+      "verifiedAt": "2026-12-22T11:00:00Z"
+    },
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "confirmingUrl": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+      "fact": "An unknown projectile struck an LNG tanker seven nautical miles southeast of Khor Fakkan in the UAE, starting a fire that was extinguished, with all crew accounted for, UKMTO said.",
+      "happenedAt": "2026-12-22T06:30:00Z",
+      "sourceUrl": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038",
+      "verifiedAt": "2026-12-22T11:00:00Z"
     }
-  ]
+  ],
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T11:00:00Z"
 }
