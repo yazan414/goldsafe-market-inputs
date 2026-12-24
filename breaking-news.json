@@ -1,33 +1,33 @@
 {
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T01:56:31Z",
   "items": [
     {
       "category": "conflict",
       "channel": "energy",
-      "confirmingUrl": "https://www.straitstimes.com/world/middle-east/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation",
-      "fact": "A drone struck the starboard side of the tanker MT Trident 9's bridge in Iraqi territorial waters, and inspectors found a suspected unexploded bomb on deck, Iraq's military said.",
-      "happenedAt": "2026-12-22T09:36:00Z",
-      "sourceUrl": "https://asharq.com/sub-live/politics/66334/الجيش-العراقي-تعرض-ناقلة-في-مياهنا-الإقليمية-لهجوم-بطائرة-مسيرة/",
-      "verifiedAt": "2026-12-23T10:56:00Z"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "confirmingUrl": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
-      "fact": "An unknown projectile struck an LNG tanker seven nautical miles southeast of Khor Fakkan in the UAE, starting a fire that was extinguished, with all crew accounted for, UKMTO said.",
-      "happenedAt": "2026-12-22T06:30:00Z",
-      "sourceUrl": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038",
-      "verifiedAt": "2026-12-23T10:56:00Z"
+      "fact": "Drones struck the oil tankers Floria and MT Wildebeest in Iraqi territorial waters south of Basra within two hours, with no casualties reported for the first and minor damage, Iraq's Security Media Cell said.",
+      "happenedAt": "2026-12-23T10:45:00Z",
+      "verifiedAt": "2026-12-24T01:56:31Z",
+      "sourceUrl": "https://www.aa.com.tr/en/middle-east/iraq-says-2-oil-tankers-targeted-in-territorial-waters-south-of-basra-port/4168819",
+      "confirmingUrl": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
     },
     {
       "category": "politics",
       "channel": "trade",
-      "confirmingUrl": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/",
-      "fact": "The US House passed the Export Controls Modernization Act 331-0, sending legislation to tighten advanced chip exports to China and require allies to restrict chipmaking-equipment sales to President Donald Trump.",
-      "happenedAt": "2026-12-21T21:33:00Z",
-      "sourceUrl": "https://clerk.house.gov/Votes/2026382",
-      "verifiedAt": "2026-12-23T10:56:00Z"
+      "fact": "The United States and China agreed to extend their Busan trade truce by six months to July 10, 2027, keeping tariff caps and Chinese critical-mineral supplies in place, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said.",
+      "happenedAt": "2026-12-23T21:28:00Z",
+      "verifiedAt": "2026-12-24T01:56:31Z",
+      "sourceUrl": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "confirmingUrl": "https://www.wvlt.tv/2026/12/23/us-china-agree-extend-trade-truce-6-months/"
+    },
+    {
+      "category": "politics",
+      "channel": "energy",
+      "fact": "The US Department of Energy proposed a rule to review and potentially block transactions involving foreign-made bulk-power grid equipment deemed a national-security risk, without immediately banning specific equipment.",
+      "happenedAt": "2026-12-23T20:39:50Z",
+      "verifiedAt": "2026-12-24T01:56:31Z",
+      "sourceUrl": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "confirmingUrl": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/"
     }
-  ],
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:56:00Z"
+  ]
 }
