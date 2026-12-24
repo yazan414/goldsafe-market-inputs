@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T01:56:31Z",
+  "updatedAt": "2026-12-24T10:57:49Z",
   "items": [
     {
       "category": "conflict",
       "channel": "energy",
-      "fact": "Drones struck the oil tankers Floria and MT Wildebeest in Iraqi territorial waters south of Basra within two hours, with no casualties reported for the first and minor damage, Iraq's Security Media Cell said.",
-      "happenedAt": "2026-12-23T10:45:00Z",
-      "verifiedAt": "2026-12-24T01:56:31Z",
-      "sourceUrl": "https://www.aa.com.tr/en/middle-east/iraq-says-2-oil-tankers-targeted-in-territorial-waters-south-of-basra-port/4168819",
-      "confirmingUrl": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
+      "fact": "A tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unknown projectile, causing multiple casualties and no reported environmental impact, UK Maritime Trade Operations said.",
+      "happenedAt": "2026-12-24T07:00:00Z",
+      "verifiedAt": "2026-12-24T10:57:49Z",
+      "sourceUrl": "https://safety4sea.com/multiple-casualties-reported-following-tanker-attack-off-oman/",
+      "confirmingUrl": "https://www.dawn.com/news/2053471"
     },
     {
       "category": "politics",
       "channel": "trade",
-      "fact": "The United States and China agreed to extend their Busan trade truce by six months to July 10, 2027, keeping tariff caps and Chinese critical-mineral supplies in place, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said.",
+      "fact": "The United States and China agreed to extend their Busan trade truce by six months to July 10, 2027, keeping tariff caps and Chinese critical-mineral supplies in place, and China confirmed the extension on December 24.",
       "happenedAt": "2026-12-23T21:28:00Z",
-      "verifiedAt": "2026-12-24T01:56:31Z",
+      "verifiedAt": "2026-12-24T10:57:49Z",
       "sourceUrl": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-      "confirmingUrl": "https://www.wvlt.tv/2026/12/23/us-china-agree-extend-trade-truce-6-months/"
+      "confirmingUrl": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact"
     },
     {
-      "category": "politics",
+      "category": "conflict",
       "channel": "energy",
-      "fact": "The US Department of Energy proposed a rule to review and potentially block transactions involving foreign-made bulk-power grid equipment deemed a national-security risk, without immediately banning specific equipment.",
-      "happenedAt": "2026-12-23T20:39:50Z",
-      "verifiedAt": "2026-12-24T01:56:31Z",
-      "sourceUrl": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
-      "confirmingUrl": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/"
+      "fact": "Drones struck three oil tankers, Floria, MT Wildebeest and Stella, in Iraqi territorial waters near Basra between 10:45 and 13:50 GMT, causing material damage and no reported casualties, Iraq's Security Media Cell said.",
+      "happenedAt": "2026-12-23T10:45:00Z",
+      "verifiedAt": "2026-12-24T10:57:49Z",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+      "confirmingUrl": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
     }
   ]
 }
