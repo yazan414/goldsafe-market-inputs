@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T10:57:49Z",
+  "updatedAt": "2026-12-25T02:00:00Z",
   "items": [
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker completing an outbound transit of the Strait of Hormuz reported a maritime security incident 19 nautical miles northeast of Khasab, Oman, at 16:34 UTC, which UK Maritime Trade Operations classified as an attack, with crew safe and no reported environmental impact.",
+      "happenedAt": "2026-12-24T16:34:00Z",
+      "verifiedAt": "2026-12-25T02:00:00Z",
+      "sourceUrl": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+      "confirmingUrl": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+    },
     {
       "category": "conflict",
       "channel": "energy",
       "fact": "A tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unknown projectile, causing multiple casualties and no reported environmental impact, UK Maritime Trade Operations said.",
       "happenedAt": "2026-12-24T07:00:00Z",
-      "verifiedAt": "2026-12-24T10:57:49Z",
-      "sourceUrl": "https://safety4sea.com/multiple-casualties-reported-following-tanker-attack-off-oman/",
+      "verifiedAt": "2026-12-25T02:00:00Z",
+      "sourceUrl": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
       "confirmingUrl": "https://www.dawn.com/news/2053471"
     },
     {
@@ -16,18 +25,9 @@
       "channel": "trade",
       "fact": "The United States and China agreed to extend their Busan trade truce by six months to July 10, 2027, keeping tariff caps and Chinese critical-mineral supplies in place, and China confirmed the extension on December 24.",
       "happenedAt": "2026-12-23T21:28:00Z",
-      "verifiedAt": "2026-12-24T10:57:49Z",
-      "sourceUrl": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-      "confirmingUrl": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "Drones struck three oil tankers, Floria, MT Wildebeest and Stella, in Iraqi territorial waters near Basra between 10:45 and 13:50 GMT, causing material damage and no reported casualties, Iraq's Security Media Cell said.",
-      "happenedAt": "2026-12-23T10:45:00Z",
-      "verifiedAt": "2026-12-24T10:57:49Z",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-      "confirmingUrl": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+      "verifiedAt": "2026-12-25T02:00:00Z",
+      "sourceUrl": "https://english.www.gov.cn/news/202612/24/content_WS6b2cce2ac6d00ca5f9a0f182.html",
+      "confirmingUrl": "https://www.barchart.com/story/news/9418769/us-china-extend-trade-truce-but-trump-says-he-ll-let-controls-on-computer-chip-exports-become-law"
     }
   ]
 }
