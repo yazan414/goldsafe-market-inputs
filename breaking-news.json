@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T11:00:00Z",
+  "updatedAt": "2026-12-28T01:56:44Z",
   "items": [
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker transiting inbound through the Strait of Hormuz was struck by an unknown projectile 18 nautical miles northeast of Khasab, Oman, at 19:02 UTC on December 27, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
+      "happenedAt": "2026-12-27T19:02:00Z",
+      "verifiedAt": "2026-12-28T01:56:44Z",
+      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman",
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/"
+    },
     {
       "category": "conflict",
       "channel": "energy",
       "fact": "A tanker 69 nautical miles northeast of Jubail, Saudi Arabia, was struck in the engine room by an unknown projectile at 22:45 UTC on December 26, causing an upper-deck fire, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
       "happenedAt": "2026-12-26T22:45:00Z",
-      "verifiedAt": "2026-12-27T11:00:00Z",
+      "verifiedAt": "2026-12-28T01:56:44Z",
       "sourceUrl": "https://www.dawn.com/news/2054136",
-      "confirmingUrl": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?update=5280067"
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/"
     },
     {
       "category": "conflict",
       "channel": "energy",
       "fact": "A tanker conducting an inbound transit of the Strait of Hormuz was struck by an unknown projectile at 19:18 UTC on December 25, with crew safe, no environmental impact reported, and the vessel able to continue its voyage, UK Maritime Trade Operations said.",
       "happenedAt": "2026-12-25T19:18:00Z",
-      "verifiedAt": "2026-12-27T11:00:00Z",
-      "sourceUrl": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100",
+      "verifiedAt": "2026-12-28T01:56:44Z",
+      "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_272-26.pdf",
       "confirmingUrl": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker 66 nautical miles northeast of Al Jubail, Saudi Arabia, was struck by an unknown projectile at 12:30 UTC on December 25, causing a fire that was extinguished, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-25T12:30:00Z",
-      "verifiedAt": "2026-12-27T11:00:00Z",
-      "sourceUrl": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
-      "confirmingUrl": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished/"
     }
   ]
 }
