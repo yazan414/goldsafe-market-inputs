@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:57:15Z",
+  "updatedAt": "2026-12-29T01:56:22Z",
   "items": [
     {
       "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker on an outbound transit of the Strait of Hormuz was struck by an unknown projectile 7 nautical miles north of Khasab, Oman, at 18:18 UTC on December 28, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
+      "happenedAt": "2026-12-28T18:18:00Z",
+      "verifiedAt": "2026-12-29T01:56:22Z",
+      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz",
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
+    },
+    {
+      "category": "conflict",
       "channel": "trade",
-      "fact": "The FAA banned U.S. carriers and U.S.-registered aircraft from Cuban airspace from 07:00 to 19:00 UTC on December 28, citing ongoing military activity after the U.S. said it struck a military facility and naval shipyard in Havana's port.",
-      "happenedAt": "2026-12-28T07:00:00Z",
-      "verifiedAt": "2026-12-28T10:57:15Z",
-      "sourceUrl": "https://airlive.net/news/2026/12/28/faa-bans-us-aircraft-from-all-cuban-airspace-after-us-strike-on-havana-port/",
-      "confirmingUrl": "https://www.wvlt.tv/2026/12/28/trump-says-us-has-launched-strikes-cubas-drone-missile-program/"
+      "fact": "The FAA extended its ban on U.S. carriers and U.S.-registered aircraft in Cuban-controlled airspace to 14:00 UTC on December 29, citing safety-of-flight risks from ongoing military activity after U.S. strikes on Havana on December 28.",
+      "happenedAt": "2026-12-28T14:35:00Z",
+      "verifiedAt": "2026-12-29T01:56:22Z",
+      "sourceUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf",
+      "confirmingUrl": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece"
     },
     {
       "category": "conflict",
       "channel": "energy",
-      "fact": "A tanker transiting inbound through the Strait of Hormuz was struck by an unknown projectile 18 nautical miles northeast of Khasab, Oman, at 19:02 UTC on December 27, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-27T19:02:00Z",
-      "verifiedAt": "2026-12-28T10:57:15Z",
-      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker 69 nautical miles northeast of Jubail, Saudi Arabia, was struck in the engine room by an unknown projectile at 22:45 UTC on December 26, causing an upper-deck fire, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-26T22:45:00Z",
-      "verifiedAt": "2026-12-28T10:57:15Z",
-      "sourceUrl": "https://www.dawn.com/news/2054136",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/"
+      "fact": "A tanker completing an outbound transit of the Strait of Hormuz was struck by an unknown projectile 9 nautical miles east of Kumzar, Oman, at 10:10 UTC on December 28, injuring one crew member, with no environmental impact reported, UK Maritime Trade Operations said.",
+      "happenedAt": "2026-12-28T10:10:00Z",
+      "verifiedAt": "2026-12-29T01:56:22Z",
+      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman",
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
     }
   ]
 }
