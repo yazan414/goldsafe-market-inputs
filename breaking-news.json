@@ -1,33 +1,33 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:56:49Z",
-  "items": [
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker on an outbound transit of the Strait of Hormuz was struck by an unknown projectile 7 nautical miles north of Khasab, Oman, at 18:18 UTC on December 28, with all crew safe and no environmental impact reported, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-28T18:18:00Z",
-      "verifiedAt": "2026-12-29T10:56:49Z",
-      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
-    },
-    {
-      "category": "conflict",
-      "channel": "trade",
-      "fact": "The FAA extended its ban on U.S. carriers and U.S.-registered aircraft in Cuban-controlled airspace to 14:00 UTC on December 29, citing safety-of-flight risks from ongoing military activity after U.S. strikes on Havana on December 28.",
-      "happenedAt": "2026-12-28T14:35:00Z",
-      "verifiedAt": "2026-12-29T10:56:49Z",
-      "sourceUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf",
-      "confirmingUrl": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker completing an outbound transit of the Strait of Hormuz was struck by an unknown projectile 9 nautical miles east of Kumzar, Oman, at 10:10 UTC on December 28, injuring one crew member, with no environmental impact reported, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-28T10:10:00Z",
-      "verifiedAt": "2026-12-29T10:56:49Z",
-      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
-    }
-  ]
+    "items": [
+        {
+            "category": "conflict",
+            "channel": "energy",
+            "confirmingUrl": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+            "fact": "A tanker on an inbound transit of the Strait of Hormuz was struck by an unknown projectile at 20:30 UTC on December 29, with crew reported safe and no environmental impact reported, UK Maritime Trade Operations said.",
+            "happenedAt": "2026-12-29T20:30:00Z",
+            "sourceUrl": "https://www.defconlevel.com/alerts/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
+            "verifiedAt": "2026-12-30T01:56:00Z"
+        },
+        {
+            "category": "conflict",
+            "channel": "energy",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+            "fact": "An unknown projectile exploded near the starboard side of a tanker 42 nautical miles south of Iraq's Al Faw at 10:55 UTC on December 29, with no damage, casualties or environmental impact reported, UK Maritime Trade Operations said.",
+            "happenedAt": "2026-12-29T10:55:00Z",
+            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-29-ukmto-projectile-explodes-near-tanker-south-of-iraq-s-al-faw",
+            "verifiedAt": "2026-12-30T01:56:00Z"
+        },
+        {
+            "category": "conflict",
+            "channel": "energy",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+            "fact": "A tanker completing an outbound transit of the Strait of Hormuz off Khasab, Oman, was struck on its port side by an unknown projectile at 18:32 UTC on December 28, causing a fire that was extinguished, with no casualties or environmental impact reported, UK Maritime Trade Operations said.",
+            "happenedAt": "2026-12-28T18:32:00Z",
+            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz",
+            "verifiedAt": "2026-12-30T01:56:00Z"
+        }
+    ],
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-30T01:56:00Z"
 }
