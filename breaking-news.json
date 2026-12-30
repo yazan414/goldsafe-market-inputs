@@ -1,33 +1,33 @@
 {
-    "items": [
-        {
-            "category": "conflict",
-            "channel": "energy",
-            "confirmingUrl": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
-            "fact": "A tanker on an inbound transit of the Strait of Hormuz was struck by an unknown projectile at 20:30 UTC on December 29, with crew reported safe and no environmental impact reported, UK Maritime Trade Operations said.",
-            "happenedAt": "2026-12-29T20:30:00Z",
-            "sourceUrl": "https://www.defconlevel.com/alerts/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
-            "verifiedAt": "2026-12-30T01:56:00Z"
-        },
-        {
-            "category": "conflict",
-            "channel": "energy",
-            "confirmingUrl": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
-            "fact": "An unknown projectile exploded near the starboard side of a tanker 42 nautical miles south of Iraq's Al Faw at 10:55 UTC on December 29, with no damage, casualties or environmental impact reported, UK Maritime Trade Operations said.",
-            "happenedAt": "2026-12-29T10:55:00Z",
-            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-29-ukmto-projectile-explodes-near-tanker-south-of-iraq-s-al-faw",
-            "verifiedAt": "2026-12-30T01:56:00Z"
-        },
-        {
-            "category": "conflict",
-            "channel": "energy",
-            "confirmingUrl": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
-            "fact": "A tanker completing an outbound transit of the Strait of Hormuz off Khasab, Oman, was struck on its port side by an unknown projectile at 18:32 UTC on December 28, causing a fire that was extinguished, with no casualties or environmental impact reported, UK Maritime Trade Operations said.",
-            "happenedAt": "2026-12-28T18:32:00Z",
-            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz",
-            "verifiedAt": "2026-12-30T01:56:00Z"
-        }
-    ],
-    "schemaVersion": 1,
-    "updatedAt": "2026-12-30T01:56:00Z"
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T10:57:03Z",
+  "items": [
+    {
+      "category": "conflict",
+      "channel": "trade",
+      "fact": "A vehicle carrier five nautical miles east of Fujairah in the Gulf of Oman was hit by an unknown projectile at 07:00 UTC on December 30, causing a fire onboard, UK Maritime Trade Operations said, citing a third-party report.",
+      "happenedAt": "2026-12-30T07:00:00Z",
+      "verifiedAt": "2026-12-30T10:57:03Z",
+      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah",
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
+    },
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker at Saudi Aramco's Jazan refinery was struck by an unknown projectile at 01:46 UTC on December 30, with crew reported safe and no environmental impact identified, UK Maritime Trade Operations said.",
+      "happenedAt": "2026-12-30T01:46:00Z",
+      "verifiedAt": "2026-12-30T10:57:03Z",
+      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-tanker-struck-by-projectile-at-saudi-arabia-s-jizan-refinery",
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/gulf-bourses-gain-investors-shrug-off-shipping-risks-region-2026-12-30/"
+    },
+    {
+      "category": "conflict",
+      "channel": "energy",
+      "fact": "A tanker on an inbound transit of the Strait of Hormuz was struck by an unknown projectile at 20:30 UTC on December 29, with crew reported safe and no environmental impact reported, UK Maritime Trade Operations said.",
+      "happenedAt": "2026-12-29T20:30:00Z",
+      "verifiedAt": "2026-12-30T10:57:03Z",
+      "sourceUrl": "https://www.defconlevel.com/alerts/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
+      "confirmingUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
+    }
+  ]
 }
