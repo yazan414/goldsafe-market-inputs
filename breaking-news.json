@@ -1,33 +1,33 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-30T10:57:03Z",
-  "items": [
-    {
-      "category": "conflict",
-      "channel": "trade",
-      "fact": "A vehicle carrier five nautical miles east of Fujairah in the Gulf of Oman was hit by an unknown projectile at 07:00 UTC on December 30, causing a fire onboard, UK Maritime Trade Operations said, citing a third-party report.",
-      "happenedAt": "2026-12-30T07:00:00Z",
-      "verifiedAt": "2026-12-30T10:57:03Z",
-      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker at Saudi Aramco's Jazan refinery was struck by an unknown projectile at 01:46 UTC on December 30, with crew reported safe and no environmental impact identified, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-30T01:46:00Z",
-      "verifiedAt": "2026-12-30T10:57:03Z",
-      "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-tanker-struck-by-projectile-at-saudi-arabia-s-jizan-refinery",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/gulf-bourses-gain-investors-shrug-off-shipping-risks-region-2026-12-30/"
-    },
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "A tanker on an inbound transit of the Strait of Hormuz was struck by an unknown projectile at 20:30 UTC on December 29, with crew reported safe and no environmental impact reported, UK Maritime Trade Operations said.",
-      "happenedAt": "2026-12-29T20:30:00Z",
-      "verifiedAt": "2026-12-30T10:57:03Z",
-      "sourceUrl": "https://www.defconlevel.com/alerts/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
-    }
-  ]
+    "items": [
+        {
+            "category": "conflict",
+            "channel": "financial_markets",
+            "confirmingUrl": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+            "fact": "Saudi Civil Defence issued a hostile aerial threat warning in Riyadh early on December 31 local time after Yemen's Houthis threatened the Al Majdoul commercial tower, and authorities said the danger had passed about 10 minutes later.",
+            "happenedAt": "2026-12-30T23:03:00Z",
+            "sourceUrl": "https://english.ajel.sa/saudi-arabia/buntuqpjn",
+            "verifiedAt": "2026-12-31T01:56:34Z"
+        },
+        {
+            "category": "conflict",
+            "channel": "trade",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/",
+            "fact": "A vehicle carrier five nautical miles east of Fujairah in the Gulf of Oman was hit by an unknown projectile at 07:00 UTC on December 30, causing a fire onboard, UK Maritime Trade Operations said, citing a third-party report.",
+            "happenedAt": "2026-12-30T07:00:00Z",
+            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah",
+            "verifiedAt": "2026-12-31T01:56:34Z"
+        },
+        {
+            "category": "conflict",
+            "channel": "energy",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/gulf-bourses-gain-investors-shrug-off-shipping-risks-region-2026-12-30/",
+            "fact": "A tanker at Saudi Aramco's Jazan refinery was struck by an unknown projectile at 01:46 UTC on December 30, with crew reported safe and no environmental impact identified, UK Maritime Trade Operations said.",
+            "happenedAt": "2026-12-30T01:46:00Z",
+            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-tanker-struck-by-projectile-at-saudi-arabia-s-jizan-refinery",
+            "verifiedAt": "2026-12-31T01:56:34Z"
+        }
+    ],
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-31T01:56:34Z"
 }
