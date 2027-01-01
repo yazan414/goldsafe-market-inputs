@@ -2,32 +2,32 @@
     "items": [
         {
             "category": "conflict",
-            "channel": "financial_markets",
-            "confirmingUrl": "https://www.reuters.com/world/middle-east/major-gulf-bourses-retreat-report-saying-trump-is-weighing-fresh-iran-attacks-2026-12-31/",
-            "fact": "Saudi Civil Defence issued a hostile aerial threat warning in Riyadh early on December 31 local time after Yemen's Houthis threatened the Al Majdoul commercial tower, authorities said the danger had passed about 10 minutes later, and the Saudi-led coalition said it shot down a Houthi ballistic missile fired at the tower.",
-            "happenedAt": "2026-12-30T23:03:00Z",
-            "sourceUrl": "https://english.ajel.sa/saudi-arabia/buntuqpjn",
-            "verifiedAt": "2026-12-31T10:56:14Z"
+            "channel": "energy",
+            "confirmingUrl": "https://www.deccanherald.com/world/west-asia/tanker-reports-explosion-off-omans-sohar-ukmto-says-4274031",
+            "fact": "A tanker reported an explosion from an unknown projectile on its port side 9 nautical miles north of Sohar, Oman, at 22:56 UTC on December 31, with damage and environmental impact unknown and no casualties reported, UK Maritime Trade Operations said.",
+            "happenedAt": "2026-12-31T22:56:00Z",
+            "sourceUrl": "https://www.ukmto.org/recent-incidents#b7882bde-0c42-4301-89b7-e451e0444d7d",
+            "verifiedAt": "2027-01-01T01:56:01Z"
         },
         {
             "category": "conflict",
             "channel": "trade",
-            "confirmingUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/",
-            "fact": "A vehicle carrier five nautical miles east of Fujairah in the Gulf of Oman was hit by an unknown projectile at 07:00 UTC on December 30, causing a fire onboard, UK Maritime Trade Operations said, citing a third-party report.",
-            "happenedAt": "2026-12-30T07:00:00Z",
-            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah",
-            "verifiedAt": "2026-12-31T10:56:14Z"
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/",
+            "fact": "The Saudi-led coalition said on December 31 that Yemen's Houthis had begun deploying drifting naval mines in the southern Red Sea and that coalition naval forces had detected and removed 26 mines laid along international shipping routes.",
+            "happenedAt": "2026-12-31T14:57:27Z",
+            "sourceUrl": "https://saudigazette.com.sa/article/667364/saudi-arabia/al-maliki-houthis-resort-to-indiscriminate-naval-mine-deployment-in-southern-red-sea",
+            "verifiedAt": "2027-01-01T01:56:01Z"
         },
         {
-            "category": "conflict",
-            "channel": "energy",
-            "confirmingUrl": "https://www.reuters.com/world/middle-east/gulf-bourses-gain-investors-shrug-off-shipping-risks-region-2026-12-30/",
-            "fact": "A tanker at Saudi Aramco's Jazan refinery was struck by an unknown projectile at 01:46 UTC on December 30, with crew reported safe and no environmental impact identified, UK Maritime Trade Operations said.",
-            "happenedAt": "2026-12-30T01:46:00Z",
-            "sourceUrl": "https://www.defconlevel.com/alert/2026-12-30-ukmto-tanker-struck-by-projectile-at-saudi-arabia-s-jizan-refinery",
-            "verifiedAt": "2026-12-31T10:56:14Z"
+            "category": "politics",
+            "channel": "trade",
+            "confirmingUrl": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
+            "fact": "The White House said President Donald Trump signed a proclamation imposing a 15% tariff on refined copper imports, including copper alloys, effective January 1, 2027, rising to 30% on January 1, 2028.",
+            "happenedAt": "2026-12-31T02:42:47Z",
+            "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+            "verifiedAt": "2027-01-01T01:56:01Z"
         }
     ],
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T10:56:14Z"
+    "updatedAt": "2027-01-01T01:56:01Z"
 }
