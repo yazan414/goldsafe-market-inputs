@@ -1,33 +1,33 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:56:57Z",
-  "items": [
-    {
-      "category": "conflict",
-      "channel": "energy",
-      "fact": "The United States and Israel launched joint strikes on Iran on the evening of January 1, 2027, with President Trump warning that Iranian energy and infrastructure would be obliterated if Iran attacks regional energy.",
-      "happenedAt": "2027-01-01T23:17:00Z",
-      "verifiedAt": "2027-01-02T01:56:57Z",
-      "sourceUrl": "https://x.com/WhiteHouse/status/2139140876320321848",
-      "confirmingUrl": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/"
-    },
-    {
-      "category": "sanctions",
-      "channel": "energy",
-      "fact": "The European Union's ban on imports of Russian liquefied natural gas took full effect on January 1, 2027, ending the transition for existing long-term contracts, while Russian pipeline gas remains permitted until later in 2027.",
-      "happenedAt": "2026-12-31T23:00:00Z",
-      "verifiedAt": "2027-01-02T01:56:57Z",
-      "sourceUrl": "https://finance.ec.europa.eu/document/download/866a5445-c9b5-4aa7-91db-5465fa250826_en?filename=faqs-sanctions-russia-lng-import-ban_en.pdf",
-      "confirmingUrl": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect"
-    },
-    {
-      "category": "politics",
-      "channel": "trade",
-      "fact": "President Trump signed a proclamation on December 31, 2026 raising US tariffs on Canadian passenger vehicles from 25% to 35% and setting a 35% tariff on Canadian core automobile parts, effective within a week of a Commerce Department Federal Register notice.",
-      "happenedAt": "2026-12-31T21:36:33Z",
-      "verifiedAt": "2027-01-02T01:56:57Z",
-      "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
-      "confirmingUrl": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25"
-    }
-  ]
+    "items": [
+        {
+            "category": "conflict",
+            "channel": "energy",
+            "confirmingUrl": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
+            "fact": "The United States and Israel launched joint strikes on Iran on the evening of January 1, 2027, with President Trump warning that Iranian energy and infrastructure would be obliterated if Iran attacks regional energy.",
+            "happenedAt": "2027-01-01T23:17:00Z",
+            "sourceUrl": "https://x.com/WhiteHouse/status/2139140876320321848",
+            "verifiedAt": "2027-01-02T10:56:22Z"
+        },
+        {
+            "category": "sanctions",
+            "channel": "energy",
+            "confirmingUrl": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect",
+            "fact": "The European Union's ban on imports of Russian liquefied natural gas took full effect on January 1, 2027, ending the transition for existing long-term contracts, while Russian pipeline gas remains permitted until later in 2027.",
+            "happenedAt": "2026-12-31T23:00:00Z",
+            "sourceUrl": "https://finance.ec.europa.eu/document/download/866a5445-c9b5-4aa7-91db-5465fa250826_en?filename=faqs-sanctions-russia-lng-import-ban_en.pdf",
+            "verifiedAt": "2027-01-02T10:56:22Z"
+        },
+        {
+            "category": "politics",
+            "channel": "trade",
+            "confirmingUrl": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
+            "fact": "President Trump signed a proclamation on December 31, 2026 raising US tariffs on Canadian passenger vehicles from 25% to 35% and setting a 35% tariff on Canadian core automobile parts, effective within a week of a Commerce Department Federal Register notice.",
+            "happenedAt": "2026-12-31T21:36:33Z",
+            "sourceUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+            "verifiedAt": "2027-01-02T10:56:22Z"
+        }
+    ],
+    "schemaVersion": 1,
+    "updatedAt": "2027-01-02T10:56:22Z"
 }
